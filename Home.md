@@ -1,1 +1,1 @@
-Welcome to the CES22_Exercicios wiki!
+Olá! Este é o wiki dos 2 primeiros exercícios. 
